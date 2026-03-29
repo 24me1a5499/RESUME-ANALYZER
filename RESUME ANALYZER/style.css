@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap');
+
+:root {
+    --primary: #6366f1;
+    --secondary: #a855f7;
+    --bg-dark: #0b0e14;
+    --sidebar-bg: #111827;
+    --card-bg: #1e293b;
+    --glass: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+/* Global Styles */
+html, body, .stApp {
+    background-color: var(--bg-dark) !important;
+    color: white !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Sidebar Styles */
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar-bg) !important;
+    border-right: 1px solid var(--glass-border);
+}
+
+.sidebar-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.metric-box {
+    background-color: #1e293b;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 2rem;
+}
+
+.metric-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.metric-item {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    margin: 4px 0;
+}
+
+/* Main Content Styles */
+.hero-title {
+    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(135deg, #818cf8 0%, #c084fc 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 3.5rem !important;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-subtitle {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 1.4rem;
+    margin-bottom: 3rem;
+}
+
+.page-header {
+    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(135deg, #818cf8 0%, #c084fc 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.5rem !important;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+/* Dashboard Cards */
+.dashboard-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.stat-card {
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    border-radius: 20px;
+    padding: 3rem 4rem;
+    text-align: center;
+    min-width: 300px;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    border-color: var(--primary);
+    background: rgba(30, 41, 59, 0.8);
+    transform: translateY(-5px);
+}
+
+.stat-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 4rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    color: #cbd5e1;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* Feature Boxes */
+.feature-container {
+    background: #1e293b;
+    border-radius: 15px;
+    padding: 1.5rem;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.feature-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-list li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+    color: #e2e8f0;
+}
+
+.feature-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+}
+
+/* Skill Tags */
+.skill-tag-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.skill-tag {
+    padding: 6px 16px;
+    background: rgba(244, 63, 94, 0.1);
+    color: #fb7185;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid rgba(244, 63, 94, 0.3);
+}
+
+.skill-tag-match {
+    background: rgba(34, 197, 94, 0.1);
+    color: #4ade80;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+/* Roadmap Styles */
+.roadmap-step {
+    margin-bottom: 2rem;
+    padding-left: 20px;
+    border-left: 2px solid var(--primary);
+}
+
+.step-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.step-obj {
+    color: #94a3b8;
+    font-size: 1rem;
+}
+
+/* Select Box & File Uploader overrides */
+div[data-baseweb="select"] > div {
+    background-color: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+div[data-testid="stFileUploader"] {
+    background-color: #1e293b !important;
+    border: 2px dashed rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    padding: 2rem !important;
+}
+
+/* Gauge Chart Container */
+.gauge-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(30, 41, 59, 0.3);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.gauge-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #94a3b8;
+    margin-bottom: 1rem;
+}
+
+.rating-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+/* Tip Cards (Image 2) */
+.tip-section-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #4ade80;
+    margin: 3rem 0 1rem 0;
+}
+
+.tip-card {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+    border-color: var(--primary);
+    background: rgba(30, 41, 59, 0.6);
+}
+
+.tip-card-critical {
+    border-left: 5px solid #ef4444;
+}
+
+.tip-card-action {
+    border-left: 5px solid #3b82f6;
+}
+
+.tip-card-success {
+    border-left: 5px solid #22c55e;
+}
+
+/* ATS Score Box (Image 3) */
+.ats-score-box {
+    background: #1e293b;
+    border: 1px solid #f59e0b;
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.ats-score-value {
+    color: #f59e0b;
+    font-size: 5rem;
+    font-weight: 800;
+    font-family: 'Orbitron', sans-serif;
+    line-height: 1;
+}
+
+.ats-score-label {
+    color: #94a3b8;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+/* Rewrite Assistant (Image 5) */
+.rewrite-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.rewrite-card {
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+}
+
+.rewrite-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: var(--primary);
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.impact-badge {
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.impact-poor { background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid #ef4444; }
+.impact-good { background: rgba(34, 197, 94, 0.1); color: #22c55e; border: 1px solid #22c55e; }
+
+/* Hide Streamlit components */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
